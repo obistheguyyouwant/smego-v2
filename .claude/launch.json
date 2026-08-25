@@ -4,7 +4,7 @@
     {
       "name": "sme-marketplace-v2",
       "runtimeExecutable": "bash",
-      "runtimeArgs": ["-c", "cd /tmp/sme-preview-v2 && exec python3 -m http.server 5174"],
+      "runtimeArgs": ["-c", "cd / && cd \"/Volumes/EXTDRIVE 1/External SSD/Home Loccation/Cursor Projects/SMEGO/site\" && exec python3 -m http.server 5174"],
       "port": 5174
     }
   ]
